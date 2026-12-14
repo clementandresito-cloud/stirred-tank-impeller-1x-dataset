@@ -1,0 +1,6 @@
+medium,cmc_g_per_L,apparent_viscosity_cP,viscosity_method,healthy_torque_median_Nm
+air,,,,0.176
+water,0,,,0.263
+cmc50,6.25,~31 (estimate),not resolved by the falling sphere; rough estimate relative to water,0.525
+cmc75,9.38,203,"falling sphere, Francis wall + Schiller-Naumann inertia corrections (Re_sphere ~8)",0.916
+cmc100,12.5,828,"falling sphere, Francis wall correction (Re_sphere 0.7)",1.221

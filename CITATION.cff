@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this data set, please cite it as below and cite the associated article."
+type: dataset
+title: "Stirred-tank impeller vibration with a once-per-revolution mark: five media, two faults"
+version: 1.0.0
+license: CC-BY-4.0
+authors:
+  - family-names: "Clemente Huamán"
+    given-names: "Miguel"
+    affiliation: "Universidad Peruana de Ciencias Aplicadas (UPC)"
+  - family-names: "De la Cruz Cóndor"
+    given-names: "Jhasid"
+    affiliation: "Universidad Peruana de Ciencias Aplicadas (UPC)"
+  - family-names: "Carrizales Navarro"
+    given-names: "José Alberto"
+    affiliation: "Universidad Peruana de Ciencias Aplicadas (UPC)"
+keywords:
+  - condition monitoring
+  - stirred tank
+  - impeller damage
+  - 1X phasor
+  - once-per-revolution mark
+  - vibration
