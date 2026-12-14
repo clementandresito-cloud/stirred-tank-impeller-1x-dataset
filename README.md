@@ -77,5 +77,9 @@ slightly.
 
 ## Licence and citation
 
-Data: CC BY 4.0. Code (`phasor_1x.py`): MIT. See `LICENSE`. Please cite the article and this data set
-(`CITATION.cff`; the DOI is assigned by Zenodo).
+Data: CC BY 4.0. Code (`phasor_1x.py`): MIT. See `LICENSE`. Please cite the article and this data set:
+
+Clemente Huamán M, De la Cruz Cóndor J and Carrizales Navarro J A 2026 Stirred-tank impeller vibration with a
+once-per-revolution mark: five media, two faults (v1.0.0) [Data set] Zenodo https://doi.org/10.5281/zenodo.25175090
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25175090.svg)](https://doi.org/10.5281/zenodo.25175090)
