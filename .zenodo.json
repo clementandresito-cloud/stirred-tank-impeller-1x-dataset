@@ -1,0 +1,16 @@
+{
+  "upload_type": "dataset",
+  "title": "Stirred-tank impeller vibration with a once-per-revolution mark: five media, two faults",
+  "description": "<p>83 recordings (2.76 h) of a laboratory stirred tank with a submerged Rushton impeller driven at 55 Hz, in five media (air, water and three carboxymethyl cellulose preparations), with the impeller healthy, with an added mass and with a removed blade. Each recording contains triaxial vibration at 1 kHz (ADXL345), the times of a once-per-revolution mark, motor current, and the drive frequency and torque. Includes an index of the recordings, a table of the media and example code that computes the 1X phasor and the N3 score.</p><p>Data set of the article <em>Impeller damage detection in a stirred tank with a changing, unmeasured medium: 1X phasor distance to a healthy reference and a measured rule for reusing that reference</em> (submitted to Measurement Science and Technology).</p>",
+  "creators": [
+    {"name": "Clemente Huamán, Miguel", "affiliation": "Universidad Peruana de Ciencias Aplicadas (UPC)"},
+    {"name": "De la Cruz Cóndor, Jhasid", "affiliation": "Universidad Peruana de Ciencias Aplicadas (UPC)"},
+    {"name": "Carrizales Navarro, José Alberto", "affiliation": "Universidad Peruana de Ciencias Aplicadas (UPC)"}
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["condition monitoring", "stirred tank", "impeller damage", "1X phasor", "once-per-revolution mark",
+               "vibration", "carboxymethyl cellulose", "novelty detection"],
+  "language": "eng",
+  "version": "1.0.0"
+}
